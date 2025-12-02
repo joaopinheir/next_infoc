@@ -1,7 +1,7 @@
 import { Container, Row } from "react-bootstrap";
 import Cards from "../componets/cards"
 export async function getServerSideProps(context) {
-    const res = await fetch(`https://next-infoc.vercel.app/api/noticias/` + context.query.id);
+    const res = await fetch(`https://apifw2c.vercel.app/noticias/id/` + context.query.id);
     const repo = await res.json(res);
     return { props: { noticias: repo } }
 }
